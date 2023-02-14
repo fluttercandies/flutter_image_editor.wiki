@@ -1,5 +1,1 @@
-Welcome to the flutter_image_editor wiki!
-
-This is a plugin for flutter.
-
-Handle image data.
+wiki 主要给开发者保留一些开发时的记忆，以便于过去几年后依然能看懂代码
